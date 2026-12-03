@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme { --color-ink:#092D2A; --color-gold:#E49A20; --color-ivory:#FAF8F4; --color-muted:#5d564e; --font-display:Oswald,"Arial Narrow",sans-serif; --font-sans:Karla,Arial,sans-serif; }
+@layer base {
+  body { @apply bg-white text-ink font-sans text-[17px] leading-relaxed; }
+  h1,h2,h3 { @apply font-display font-bold uppercase leading-none; }
+  h1 { font-size:clamp(44px,7vw,104px); } h2 { @apply text-4xl mb-4; } h3 { @apply text-2xl; }
+  input,select,textarea { @apply w-full min-w-0 border border-ink bg-white p-3 text-ink; }
+  label { @apply block font-semibold text-sm; }
+  :focus-visible { outline:3px solid var(--color-gold); outline-offset:2px; }
+}
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-4; }
+  .btn { @apply inline-block cursor-pointer bg-ink px-6 py-3 text-sm font-semibold uppercase tracking-widest text-white hover:bg-gold hover:text-ink disabled:opacity-50; }
+  .btn-gold { @apply bg-gold text-ink hover:bg-white; }
+  .err { @apply font-semibold text-red-800; }
+  .note { @apply border border-ink bg-ivory p-3; }
+  .grid-cards { @apply grid gap-6 sm:grid-cols-2 lg:grid-cols-3; }
+}

@@ -1,0 +1,398 @@
+[
+ {
+  "n": "Andhra Pradesh",
+  "t": "S",
+  "r": "South",
+  "p": [
+   "Araku Valley",
+   "Borra Caves",
+   "Gandikota",
+   "Tirupati"
+  ]
+ },
+ {
+  "n": "Arunachal Pradesh",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Tawang",
+   "Ziro Valley",
+   "Bomdila",
+   "Namdapha National Park"
+  ]
+ },
+ {
+  "n": "Assam",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Kaziranga National Park",
+   "Majuli",
+   "Kamakhya Temple",
+   "Manas National Park"
+  ]
+ },
+ {
+  "n": "Bihar",
+  "t": "S",
+  "r": "East",
+  "p": [
+   "Bodh Gaya",
+   "Nalanda",
+   "Rajgir",
+   "Vikramshila"
+  ]
+ },
+ {
+  "n": "Chhattisgarh",
+  "t": "S",
+  "r": "Central",
+  "p": [
+   "Chitrakote Falls",
+   "Sirpur",
+   "Barnawapara Sanctuary",
+   "Tirathgarh Falls"
+  ]
+ },
+ {
+  "n": "Goa",
+  "t": "S",
+  "r": "West",
+  "p": [
+   "Palolem Beach",
+   "Old Goa",
+   "Fort Aguada",
+   "Dudhsagar Falls"
+  ]
+ },
+ {
+  "n": "Gujarat",
+  "t": "S",
+  "r": "West",
+  "p": [
+   "Rann of Kutch",
+   "Gir National Park",
+   "Somnath Temple",
+   "Rani ki Vav"
+  ]
+ },
+ {
+  "n": "Haryana",
+  "t": "S",
+  "r": "North",
+  "p": [
+   "Kurukshetra",
+   "Sultanpur National Park",
+   "Morni Hills",
+   "Pinjore Gardens"
+  ]
+ },
+ {
+  "n": "Himachal Pradesh",
+  "t": "S",
+  "r": "North",
+  "p": [
+   "Manali",
+   "Shimla",
+   "Spiti Valley",
+   "Dharamshala"
+  ]
+ },
+ {
+  "n": "Jharkhand",
+  "t": "S",
+  "r": "East",
+  "p": [
+   "Hundru Falls",
+   "Betla National Park",
+   "Netarhat",
+   "Baidyanath Temple"
+  ]
+ },
+ {
+  "n": "Karnataka",
+  "t": "S",
+  "r": "South",
+  "p": [
+   "Hampi",
+   "Mysore Palace",
+   "Coorg",
+   "Gokarna"
+  ]
+ },
+ {
+  "n": "Kerala",
+  "t": "S",
+  "r": "South",
+  "p": [
+   "Munnar",
+   "Alappuzha Backwaters",
+   "Wayanad",
+   "Varkala"
+  ]
+ },
+ {
+  "n": "Madhya Pradesh",
+  "t": "S",
+  "r": "Central",
+  "p": [
+   "Khajuraho",
+   "Sanchi Stupa",
+   "Kanha National Park",
+   "Orchha"
+  ]
+ },
+ {
+  "n": "Maharashtra",
+  "t": "S",
+  "r": "West",
+  "p": [
+   "Ajanta Caves",
+   "Ellora Caves",
+   "Lonavala",
+   "Gateway of India"
+  ]
+ },
+ {
+  "n": "Manipur",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Loktak Lake",
+   "Kangla Fort",
+   "Keibul Lamjao National Park",
+   "Ukhrul"
+  ]
+ },
+ {
+  "n": "Meghalaya",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Cherrapunji",
+   "Dawki",
+   "Shillong",
+   "Mawlynnong"
+  ]
+ },
+ {
+  "n": "Mizoram",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Aizawl",
+   "Phawngpui Peak",
+   "Vantawng Falls",
+   "Reiek"
+  ]
+ },
+ {
+  "n": "Nagaland",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Dzukou Valley",
+   "Kohima",
+   "Khonoma",
+   "Mokokchung"
+  ]
+ },
+ {
+  "n": "Odisha",
+  "t": "S",
+  "r": "East",
+  "p": [
+   "Konark Sun Temple",
+   "Puri",
+   "Chilika Lake",
+   "Simlipal National Park"
+  ]
+ },
+ {
+  "n": "Punjab",
+  "t": "S",
+  "r": "North",
+  "p": [
+   "Golden Temple",
+   "Jallianwala Bagh",
+   "Wagah Border",
+   "Anandpur Sahib"
+  ]
+ },
+ {
+  "n": "Rajasthan",
+  "t": "S",
+  "r": "North",
+  "p": [
+   "Jaipur",
+   "Udaipur",
+   "Jaisalmer",
+   "Ranthambore"
+  ]
+ },
+ {
+  "n": "Sikkim",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Gangtok",
+   "Pelling",
+   "Tsomgo Lake",
+   "Yumthang Valley"
+  ]
+ },
+ {
+  "n": "Tamil Nadu",
+  "t": "S",
+  "r": "South",
+  "p": [
+   "Madurai",
+   "Mahabalipuram",
+   "Ooty",
+   "Rameswaram"
+  ]
+ },
+ {
+  "n": "Telangana",
+  "t": "S",
+  "r": "South",
+  "p": [
+   "Charminar",
+   "Golconda Fort",
+   "Ramappa Temple",
+   "Bogatha Waterfalls"
+  ]
+ },
+ {
+  "n": "Tripura",
+  "t": "S",
+  "r": "Northeast",
+  "p": [
+   "Ujjayanta Palace",
+   "Neermahal",
+   "Unakoti",
+   "Jampui Hills"
+  ]
+ },
+ {
+  "n": "Uttar Pradesh",
+  "t": "S",
+  "r": "North",
+  "p": [
+   "Taj Mahal",
+   "Varanasi",
+   "Fatehpur Sikri",
+   "Sarnath"
+  ]
+ },
+ {
+  "n": "Uttarakhand",
+  "t": "S",
+  "r": "North",
+  "p": [
+   "Rishikesh",
+   "Nainital",
+   "Valley of Flowers",
+   "Kedarnath"
+  ]
+ },
+ {
+  "n": "West Bengal",
+  "t": "S",
+  "r": "East",
+  "p": [
+   "Darjeeling",
+   "Sundarbans",
+   "Victoria Memorial",
+   "Santiniketan"
+  ]
+ },
+ {
+  "n": "Andaman and Nicobar Islands",
+  "t": "U",
+  "r": "East",
+  "p": [
+   "Radhanagar Beach",
+   "Cellular Jail",
+   "Ross Island",
+   "Baratang Island"
+  ]
+ },
+ {
+  "n": "Chandigarh",
+  "t": "U",
+  "r": "North",
+  "p": [
+   "Rock Garden",
+   "Sukhna Lake",
+   "Capitol Complex",
+   "Rose Garden"
+  ]
+ },
+ {
+  "n": "Dadra and Nagar Haveli and Daman and Diu",
+  "t": "U",
+  "r": "West",
+  "p": [
+   "Diu Fort",
+   "Nagoa Beach",
+   "Devka Beach",
+   "Vanganga Lake Garden"
+  ]
+ },
+ {
+  "n": "Delhi",
+  "t": "U",
+  "r": "North",
+  "p": [
+   "Red Fort",
+   "Qutub Minar",
+   "Humayun's Tomb",
+   "India Gate"
+  ]
+ },
+ {
+  "n": "Jammu and Kashmir",
+  "t": "U",
+  "r": "North",
+  "p": [
+   "Dal Lake",
+   "Gulmarg",
+   "Pahalgam",
+   "Sonamarg"
+  ]
+ },
+ {
+  "n": "Ladakh",
+  "t": "U",
+  "r": "North",
+  "p": [
+   "Pangong Lake",
+   "Nubra Valley",
+   "Thiksey Monastery",
+   "Tso Moriri"
+  ]
+ },
+ {
+  "n": "Lakshadweep",
+  "t": "U",
+  "r": "South",
+  "p": [
+   "Agatti Island",
+   "Bangaram Island",
+   "Minicoy",
+   "Kavaratti"
+  ]
+ },
+ {
+  "n": "Puducherry",
+  "t": "U",
+  "r": "South",
+  "p": [
+   "Promenade Beach",
+   "Auroville",
+   "White Town",
+   "Paradise Beach"
+  ]
+ }
+]
